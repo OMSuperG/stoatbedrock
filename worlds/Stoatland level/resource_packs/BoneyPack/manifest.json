@@ -1,0 +1,18 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "Boney Pack",
+		"description": "Gives \"skeletons\" their rightful name: Boney Boys.",
+		"uuid": "bb4d11e9-14df-478e-ac58-29e50a73079c",
+		"version": [1, 0, 0],
+		"min_engine_version": [1, 20, 0]
+	},
+	"modules": [
+		{
+			"description": "Resource module",
+			"type": "resources",
+			"uuid": "e336d482-f252-436f-be12-ea15cb4b3ea4",
+			"version": [1, 0, 0]
+		}
+	]
+}

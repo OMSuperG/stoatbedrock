@@ -1,0 +1,17 @@
+achievement.snipeSkeleton.desc=Kill a boney boy with an arrow from more than 50 meters
+entity.skeleton.name=Boney Boy
+entity.skeleton_horse.name=Boney Horse
+entity.wither_skeleton.name=Wither Boney Boy
+howtoplay.armor.text.2=Armor can be crafted from Leather, Iron, Gold, or Diamond. Chainmail Armor can be obtained through villager trading and loot from zombies and boney boys.
+howtoplay.nightfall.new.text.2=At night, the Overworld is home to zombies, spiders, boney boys, and other dangerous creatures we call §ehostile mobs§f.
+howtoplay.pets.text.2=Wolves are a neutral mob that hunt in the colder climates. They will attack Rabbits, Boney Boys, and Sheep but run away from Llamas. They won't attack you unless you provoke them. You can tame them by giving them Bones.
+item.spawn_egg.entity.skeleton_horse.name=Boney Horse Spawn Egg
+item.spawn_egg.entity.skeleton.name=Boney Boy Spawn Egg
+item.spawn_egg.entity.wither_skeleton.name=Wither Boney Boy Spawn Egg
+item.skull.skeleton.name=Boney Boy Skull
+item.skull.wither.name=Wither Boney Boy Skull
+midgameTips.9=Bonemeal (crafted from a boney boy bone) can be used as a fertilizer and can make things grow instantly!
+midgameTips.44=Taming a boney horse doesn't require a saddle.
+lategameTips.10=A Spider Jockey is the rare appearance of a spider being ridden by a boney boy!
+lategameTips.15=Monsters that are killed by boney boys arrows have a chance of dropping music discs.
+tips.creative.11=Wolves will attack boney boys to chew on their tasty bones.
